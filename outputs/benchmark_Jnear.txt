@@ -1,0 +1,9 @@
+# command: cd code/benchmark; python3 -BS Jnear.py
+curvature 5 cutoff 0 compact bound times 1e6 1283103
+curvature 5 cutoff 100 compact bound times 1e6 1258509
+curvature 5 cutoff 102 compact bound times 1e6 1207332
+curvature 5 cutoff 104 compact bound times 1e6 1190015
+curvature 5 cutoff 106 compact bound times 1e6 1177297
+curvature 5 cutoff 108 compact bound times 1e6 1169299
+curvature 5 cutoff 110 compact bound times 1e6 1161850
+curvature 5 cutoff 115 compact bound times 1e6 1154616

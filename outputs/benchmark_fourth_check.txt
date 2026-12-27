@@ -1,0 +1,3 @@
+# command: cd code/benchmark; python3 -BS fourth_check.py .
+PASS exact quadratic lower bounds 13117227
+PASS independent quantile area 94587317093287449877889210335799/100000000000000000000000000000000 0.9458731709328745 16

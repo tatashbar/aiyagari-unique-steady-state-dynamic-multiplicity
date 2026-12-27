@@ -1,0 +1,2 @@
+# command: cd code/four_state/cert_worker; python3 -B rebuild_main_certificate.py
+PASS: regenerated every exact rational field of the main fixture

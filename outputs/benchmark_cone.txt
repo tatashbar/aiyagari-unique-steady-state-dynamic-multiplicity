@@ -1,0 +1,4 @@
+# command: cd code/benchmark; python3 -BS cone.py . --four
+Checked price coverage through 1/25 80 bins
+PASS exact cone checks 3
+PASS independent quantile area 24930719568336467178988790435591/25000000000000000000000000000000 0.9972287827334587 69

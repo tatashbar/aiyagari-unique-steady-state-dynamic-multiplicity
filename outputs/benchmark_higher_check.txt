@@ -1,0 +1,11 @@
+# command: cd code/benchmark; python3 -BS higher_check.py
+verified correction and slack bound 19793/16000
+verified 4 271 232 35
+verified 4 232 225 18
+verified 4 225 219 29
+verified 4 219 216 31
+verified 4 216 214 42
+verified 5 286 236 47
+verified 5 236 234 35
+verified 5 234 233 36
+verified 5 233 232 47

@@ -1,0 +1,10 @@
+# command: cd code/benchmark; python3 -BS region.py
+PASS 2 103733 /100000, 16744 nodes, 132271 pieces
+PASS 3 103902 /100000, 15464 nodes, 122080 pieces
+PASS stationary comparison at curvatures 2 3 subintervals 55 depth 7
+PASS 3 103552 /100000, 15805 nodes, 124714 pieces
+PASS 4 103736 /100000, 16035 nodes, 126581 pieces
+PASS stationary comparison at curvatures 3 4 subintervals 59 depth 7
+PASS 4 103360 /100000, 17314 nodes, 136760 pieces
+PASS 5 103555 /100000, 15178 nodes, 119349 pieces
+PASS stationary comparison at curvatures 4 5 subintervals 68 depth 7

@@ -1,0 +1,4 @@
+# command: python3 -B -S code/curvature/box.py
+Stationary comparison boxes 742
+PASS: polynomial bounds and normalized cost below .8
+PASS: limiting log SD in (.18,.20), persistence in (.82,.87)

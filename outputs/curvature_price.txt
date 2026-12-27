@@ -1,0 +1,2 @@
+# command: python3 -B -S code/curvature/price.py
+lower price slack 13215429854518469971/334788558603565150000 0.039473959055355064

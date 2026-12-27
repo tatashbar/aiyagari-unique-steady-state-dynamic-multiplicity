@@ -1,0 +1,6 @@
+# command: python3 -B -S code/curvature/site.py
+PASS price slack > .0015
+PASS support, second moments, reset, minimum innovation > .06006, RMS > .06019
+PASS log SD in (.18,.19), log autocorrelation in (.801,.809)
+PASS support, second moments, reset, minimum innovation > .05527, RMS > .05560
+PASS log SD in (.18,.191), log autocorrelation in (.821,.828)

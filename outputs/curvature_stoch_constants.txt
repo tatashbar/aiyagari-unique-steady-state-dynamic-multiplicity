@@ -1,0 +1,2 @@
+# command: python3 -B -S code/curvature/stoch_constants.py
+PASS: analytical constants in the 240-state proof

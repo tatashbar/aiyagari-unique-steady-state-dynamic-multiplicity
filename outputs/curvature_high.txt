@@ -1,0 +1,2 @@
+# command: python3 -B -S code/curvature/high.py
+PASS: production test for gamma from 2 through 5 when r >= 1.035

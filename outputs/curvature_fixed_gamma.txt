@@ -1,0 +1,6 @@
+# command: python3 -B -S code/curvature/fixed_gamma.py
+positive assets, reset and stationary inequalities
+clearing faces
+worst normalized loss upper numerator 220206554725 over 1000000000000
+log variance and correlation, denominator 1000000000000 (73234598053, 73234598088) (898618180889, 898618181784)
+PASS: fixed primitive exclusion for all gamma in [2,5]

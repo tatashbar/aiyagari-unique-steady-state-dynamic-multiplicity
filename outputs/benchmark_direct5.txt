@@ -1,0 +1,3 @@
+# command: cd code/benchmark; python3 -BS direct5.py
+Curvature five scalar bounds passed
+Curvature 5 conditional cost 99725858242252835140309981524931/100000000000000000000000000000000 0.9972585824225284 bin 69

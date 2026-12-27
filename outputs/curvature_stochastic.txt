@@ -1,0 +1,6 @@
+# command: python3 -B -S code/curvature/stochastic.py
+positive assets, reset and stationary inequalities
+clearing faces
+worst normalized loss upper numerator 330026754809 over 1000000000000
+log variance and correlation, denominator 1000000000000 (73276626303, 73276626353) (898124535700, 898124536969)
+PASS: fixed primitive exclusion for all gamma in [1,5]

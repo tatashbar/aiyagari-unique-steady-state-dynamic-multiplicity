@@ -1,0 +1,2 @@
+# command: python3 -B -S code/curvature/labor.py
+PASS: sparse labor generator timing, innovation bounds and reference budgets

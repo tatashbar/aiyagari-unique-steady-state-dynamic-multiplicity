@@ -1,0 +1,15 @@
+# command: cd code/benchmark; python3 -BS independent.py .
+PASS signed stationary mean test 2 103900
+PASS signed stationary mean test 2 103902
+PASS signed stationary mean test 3 103733
+PASS signed stationary mean test 3 103736
+PASS signed stationary mean test 4 103552
+PASS signed stationary mean test 4 103555
+PASS signed stationary mean test 5 103360
+PASS signed stationary mean test 5 103364
+PASS strict tail recursion, upper = 0
+PASS weak upper tail 35 5288095252265983/10000000000000000000000
+PASS weak upper tail 40 131931997397591/10000000000000000000000
+PASS weak upper tail 45 1959979460369/10000000000000000000000
+PASS weak upper tail 50 4184661359/2500000000000000000000
+PASS strict tail recursion, upper = 1

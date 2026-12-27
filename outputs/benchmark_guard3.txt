@@ -1,0 +1,4 @@
+# command: cd code/benchmark; python3 -BS guard3.py
+weighted loss bound 544771448/689725125 0.7898384852951384
+weighted loss bound 24154/28125 0.8588088888888888
+PASS curvature-three corridor, floors, discount and slack checks

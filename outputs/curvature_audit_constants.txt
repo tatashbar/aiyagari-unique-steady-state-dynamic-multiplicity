@@ -1,0 +1,3 @@
+# command: python3 -B -S code/curvature/audit_constants.py
+PASS stationary curvature thresholds
+PASS high curvature technology and scalar thresholds

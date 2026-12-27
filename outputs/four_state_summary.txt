@@ -1,0 +1,14 @@
+# command: cd code/four_state/cert_worker; python3 -B verify_finite_cycle.py exact_spell_large_independent.json --summary
+{
+  "verified": true,
+  "capital_approx": [
+    1.0,
+    1.5125442064437635
+  ],
+  "amplitude_approx": 0.5125442064437635,
+  "period": 2,
+  "atom_counts": [
+    5,
+    5
+  ]
+}

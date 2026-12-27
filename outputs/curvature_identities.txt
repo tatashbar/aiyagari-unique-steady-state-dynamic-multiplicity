@@ -1,0 +1,2 @@
+# command: python3 -B -S code/curvature/identities.py
+PASS: polynomial identities, adjusted reset margin and innovation bounds

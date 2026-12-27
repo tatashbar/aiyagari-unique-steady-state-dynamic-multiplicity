@@ -1,0 +1,2 @@
+# command: cd code/benchmark; python3 -BS five_constants.py
+PASS all scalar checks. Loss polynomial upper bound 158336608952731/125000000000000

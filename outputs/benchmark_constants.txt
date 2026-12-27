@@ -1,0 +1,2 @@
+# command: cd code/benchmark; python3 -BS constants.py
+Cross-conditions for curvature three passed

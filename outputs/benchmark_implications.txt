@@ -1,0 +1,3 @@
+# command: cd code/benchmark; python3 -BS implications.py
+PASS curvature 4 necessary K/S > 1.17 implies Y/Y* > 1.0581 and K/S always < 1.975
+PASS curvature 5 necessary K/S > 1.04 implies Y/Y* > 1.0142 and K/S always < 2.086

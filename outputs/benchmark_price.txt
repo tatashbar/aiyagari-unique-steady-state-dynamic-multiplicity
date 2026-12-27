@@ -1,0 +1,5 @@
+# command: cd code/benchmark; python3 -BS price.py
+PASS stationary comparison at curvature 2 subintervals 270 depth 8
+PASS stationary comparison at curvature 3 subintervals 308 depth 8
+PASS stationary comparison at curvature 4 subintervals 327 depth 8
+PASS stationary comparison at curvature 5 subintervals 378 depth 8

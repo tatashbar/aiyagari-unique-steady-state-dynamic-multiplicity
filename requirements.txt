@@ -1,6 +1,6 @@
 # Only for the optional programs code/seeds.py and code/policy_seeds.py (mpmath),
-# code/technology.py (sympy), code/benchmark_numeric.py, code/search/ and the
-# table generators in code/annual/ and code/corridor/ (numpy, scipy)
+# code/technology.py and code/four_state/replay.sh (sympy), code/benchmark_numeric.py, code/search/ and the
+# table generators in code/annual/, code/corridor/ and code/benchmark/ (numpy, scipy)
 mpmath==1.3.0
 sympy==1.14.0
 numpy==2.4.2

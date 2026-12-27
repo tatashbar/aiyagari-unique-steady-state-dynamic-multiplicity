@@ -1,0 +1,4 @@
+# command: cd code/benchmark; python3 -BS Jbound.py
+gamma 3 compact J times 1e6 <= 1376925
+gamma 4 compact J times 1e6 <= 1357275
+gamma 5 compact J times 1e6 <= 1340366

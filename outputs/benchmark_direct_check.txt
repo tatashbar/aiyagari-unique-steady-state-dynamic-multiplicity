@@ -1,0 +1,3 @@
+# command: cd code/benchmark; python3 -BS direct_check.py .
+PASS exact quadratic lower bounds 5663290
+PASS independent quantile area 47165472304390950566881404166533/50000000000000000000000000000000 0.943309446087819 6

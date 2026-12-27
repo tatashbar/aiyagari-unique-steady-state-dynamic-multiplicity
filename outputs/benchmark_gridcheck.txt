@@ -1,0 +1,14 @@
+# command: cd code/benchmark; python3 -BS gridcheck.py .
+143 18340
+144 18340
+146 18338
+148 18337
+151 18335
+155 18333
+160 18331
+165 18328
+175 18323
+185 18318
+200 18311
+225 18300
+total verified positive saving tests 219934
