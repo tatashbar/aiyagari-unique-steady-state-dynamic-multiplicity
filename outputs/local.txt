@@ -1,0 +1,4 @@
+# command: python3 -B code/certificates/local.py
+PASS. Regular forward map and invertible Jacobian.
+PASS. Four stable eigenvalues and one simple unstable eigenvalue.
+PASS. Initial assets and next capital parametrize the stable manifold.

@@ -1,0 +1,96 @@
+{
+  "title": "A Unique Steady State Does Not Determine the Future in the Aiyagari Model",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-26",
+  "creators": [
+    {
+      "name": "Atashbar, Tohid",
+      "orcid": "0009-0006-9907-2777"
+    }
+  ],
+  "description": "<p>Uniqueness and Dynamics in the Aiyagari Model — Research Series, Paper 2. This is ongoing work; the most recent version is at https://github.com/tatashbar/aiyagari-unique-steady-state-dynamic-multiplicity.</p><p>Can an economy leave its unique steady state without an aggregate shock? In a five-state Aiyagari economy, the stationary joint distribution of wealth and productivity admits a continuum of competitive paths that return to it and two paths that approach opposite phases of a permanent cycle. Capital on the latter paths differs after one period by almost 30% of stationary capital. Households finance a predictable earnings decline at a cost that depends on the order of future returns. Their saving choices sustain distinct price sequences. Polynomial identities establish global stationary uniqueness, and a contraction on infinite sequences verifies both transitions. The result persists under small changes in primitives, including changes that give every labor transition positive probability. The example establishes possibility and is not a calibration: depreciation is 99.9%, the capital share is about 0.3% and the stationary net return is negative. This is Paper 2 of the series \"Uniqueness and Dynamics in the Aiyagari Model\", which has three papers; the footnote on page 1 lists them with their repositories. The paper has not yet been peer reviewed.</p><p>Limits: The example establishes possibility and is not a calibration. Depreciation is 99.9%, the capital share is about 0.315%, the gross return is 0.0234375, and earnings fall severely in one state. The neighborhood of primitives in Theorem 1 is open, but we give no bound on its size. It may be very small, because the cycle reacts strongly to small changes in the primitives. Lemma 2 concerns one sign condition in a four-stage spell and is not a necessary condition for multiplicity in general. The welfare figures refer to this example only.</p><p><strong>How this work was carried out.</strong> The modeling work in this paper was carried out by the author with the use of three AI systems, Astra 6.3 (OpenAI), Claude Fable 5.2 and Claude Opus 5.6 (Anthropic), along with his own AI modeling tool, Economic Modeling Studio (\"The Studio\"), https://github.com/tatashbar/Economic-Modeling-Studio, under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue and set the standards of verification. Under that direction the results, their proofs, the programs and the first version of the text were obtained with Astra 6.3. The programs were run again and the proofs and the text were checked separately with the Claude systems. These checks led to an exact statement of the primitives that may vary in Section 8, a warning on the size of the neighborhood, and a fuller account of earlier work; no number and no step of a proof needed a correction. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.</p><p>The paper, its LaTeX source, the programs (Python, standard library; two optional programs use mpmath and SymPy) and their saved outputs are at https://github.com/tatashbar/aiyagari-unique-steady-state-dynamic-multiplicity.</p><p>The views expressed are those of the author and do not necessarily represent the views of the IMF, its Executive Board, or IMF management.</p><p>Licence: paper and saved outputs CC BY 4.0; programs MIT.</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Aiyagari model",
+    "incomplete markets",
+    "dynamic multiplicity",
+    "wealth distribution",
+    "endogenous cycles"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/tatashbar/aiyagari-unique-steady-state-dynamic-multiplicity",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.2307/1885506",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/0022-0531(87)90011-1",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.jedc.2026.105390",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1006/jeth.2000.2720",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.jmateco.2024.103008",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2307/2118417",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.jmateco.2004.09.005",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25306843",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25034754",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2139/ssrn.3250651",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF01212028",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.2609.03730",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.26509/frbc-wp-202413",
+      "relation": "cites",
+      "scheme": "doi"
+    }
+  ],
+  "version": "1.0",
+  "language": "eng"
+}

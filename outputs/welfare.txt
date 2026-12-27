@@ -1,0 +1,18 @@
+# command: python3 -B code/certificates/welfare.py
+row 0 shift bound 25381479/1000000000000000000000000 row sum bound 4942672732733647/12500000000000000000000
+row 1 shift bound 44351/1953125000000000000000 row sum bound 3158395793636058359/1000000000000000000000000
+PASS: strict self-map and contraction, feasible interior spells, ratio in (1.34682,1.34683)
+Phase 0 shift/r < 7638 /10^6, Lipschitz < 608173 /10^6
+Phase 1 shift/r < 8419 /10^6, Lipschitz < 608171 /10^6
+PASS. Both transitions to opposite phases from the stationary law.
+Phase 0 bounds in units 1e-5: C(0), Gini(1), consumption-equivalent gain, c(0) by state
+[(35283, 35284), (58910, 58914), (112, 113), (105360, 105362), (13181, 13182), (2397, 2398), (337, 338), (74999, 75001)]
+State-conditional consumption-equivalent gains in units 1e-5
+[(1915, 1916), (-2092, -2090), (1939, 1940), (-144, -143), (-2090, -2089)]
+Phase 1 bounds in units 1e-5: C(0), Gini(1), consumption-equivalent gain, c(0) by state
+[(33594, 33595), (52068, 52070), (-364, -363), (94160, 94161), (17054, 17055), (2123, 2124), (337, 338), (74999, 75001)]
+State-conditional consumption-equivalent gains in units 1e-5
+[(-2091, -2090), (1916, 1917), (-2136, -2135), (-75, -74), (1914, 1915)]
+Initial Gini in units 1e-5 (51134, 51135)
+C ratio in units 1e-5 (105027, 105029)
+PASS. Date-zero consumption, date-one wealth Gini and lifetime welfare.

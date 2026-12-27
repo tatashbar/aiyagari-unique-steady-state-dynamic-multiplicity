@@ -1,0 +1,3 @@
+# Only for the optional programs code/seeds.py and code/technology.py
+mpmath==1.3.0
+sympy==1.14.0

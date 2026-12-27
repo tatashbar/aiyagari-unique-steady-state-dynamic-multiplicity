@@ -1,0 +1,5 @@
+# command: python3 -B code/certificates/unique.py
+R in [10,233]/10000: 20 leaves, maximum depth 9
+R in [233,236]/10000: 1 leaves, maximum depth 0
+R in [236,600]/10000: 17 leaves, maximum depth 9
+PASS: unique stationary clearing at 3/128.

@@ -1,0 +1,7 @@
+# command: python3 -B code/certificates/transition.py
+row 0 shift bound 25381479/1000000000000000000000000 row sum bound 4942672732733647/12500000000000000000000
+row 1 shift bound 44351/1953125000000000000000 row sum bound 3158395793636058359/1000000000000000000000000
+PASS: strict self-map and contraction, feasible interior spells, ratio in (1.34682,1.34683)
+Phase 0 shift/r < 7638 /10^6, Lipschitz < 608173 /10^6
+Phase 1 shift/r < 8419 /10^6, Lipschitz < 608171 /10^6
+PASS. Both transitions to opposite phases from the stationary law.

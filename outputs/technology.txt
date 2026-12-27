@@ -1,0 +1,3 @@
+# command: python3 -B code/technology.py
+passed
+PASS. Alternating derivative identities and rational cutoff.

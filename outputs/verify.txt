@@ -1,0 +1,51 @@
+# command: python3 -B code/verify.py
+
+CHECK algebra
+PASS: stationary calibration, return bounds, reset and split inequalities.
+PASS: exact free-spell identities, P/x^2 > 370000000 and H/x^2 < -214000000 on their required ranges.
+
+CHECK unique
+R in [10,233]/10000: 20 leaves, maximum depth 9
+R in [233,236]/10000: 1 leaves, maximum depth 0
+R in [236,600]/10000: 17 leaves, maximum depth 9
+PASS: unique stationary clearing at 3/128.
+
+CHECK local
+PASS. Regular forward map and invertible Jacobian.
+PASS. Four stable eigenvalues and one simple unstable eigenvalue.
+PASS. Initial assets and next capital parametrize the stable manifold.
+
+CHECK review_check
+PASS: direct linear solves, weighted dominance, characteristic signs and boundary determinant.
+Boundary determinant, constant first: 0 -110123248071955381498243724593962521727833322029056/9746723008635400872536143519901439910511880555687890625 -440492992287821525992974898375850086911333288116224/790274838538005476151579204316332965717179504515234375 -1761971969151286103971899593503400347645333152464896/72556250684630775726075510073707989408277026469140625
+
+CHECK aggregates
+row 0 shift bound 25381479/1000000000000000000000000 row sum bound 4942672732733647/12500000000000000000000
+row 1 shift bound 44351/1953125000000000000000 row sum bound 3158395793636058359/1000000000000000000000000
+PASS: strict self-map and contraction, feasible interior spells, ratio in (1.34682,1.34683)
+Limiting high-capital phase relative to low-capital phase
+Output
+1.000939 < ratio < 1.000940
+Consumption
+1.05096 < ratio < 1.05097
+
+CHECK welfare
+row 0 shift bound 25381479/1000000000000000000000000 row sum bound 4942672732733647/12500000000000000000000
+row 1 shift bound 44351/1953125000000000000000 row sum bound 3158395793636058359/1000000000000000000000000
+PASS: strict self-map and contraction, feasible interior spells, ratio in (1.34682,1.34683)
+Phase 0 shift/r < 7638 /10^6, Lipschitz < 608173 /10^6
+Phase 1 shift/r < 8419 /10^6, Lipschitz < 608171 /10^6
+PASS. Both transitions to opposite phases from the stationary law.
+Phase 0 bounds in units 1e-5: C(0), Gini(1), consumption-equivalent gain, c(0) by state
+[(35283, 35284), (58910, 58914), (112, 113), (105360, 105362), (13181, 13182), (2397, 2398), (337, 338), (74999, 75001)]
+State-conditional consumption-equivalent gains in units 1e-5
+[(1915, 1916), (-2092, -2090), (1939, 1940), (-144, -143), (-2090, -2089)]
+Phase 1 bounds in units 1e-5: C(0), Gini(1), consumption-equivalent gain, c(0) by state
+[(33594, 33595), (52068, 52070), (-364, -363), (94160, 94161), (17054, 17055), (2123, 2124), (337, 338), (74999, 75001)]
+State-conditional consumption-equivalent gains in units 1e-5
+[(-2091, -2090), (1916, 1917), (-2136, -2135), (-75, -74), (1914, 1915)]
+Initial Gini in units 1e-5 (51134, 51135)
+C ratio in units 1e-5 (105027, 105029)
+PASS. Date-zero consumption, date-one wealth Gini and lifetime welfare.
+
+All checks passed. welfare imports transition, which verifies the limiting cycle first.

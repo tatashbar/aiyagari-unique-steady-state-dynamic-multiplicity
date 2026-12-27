@@ -1,0 +1,9 @@
+# command: python3 -B code/certificates/aggregates.py
+row 0 shift bound 25381479/1000000000000000000000000 row sum bound 4942672732733647/12500000000000000000000
+row 1 shift bound 44351/1953125000000000000000 row sum bound 3158395793636058359/1000000000000000000000000
+PASS: strict self-map and contraction, feasible interior spells, ratio in (1.34682,1.34683)
+Limiting high-capital phase relative to low-capital phase
+Output
+1.000939 < ratio < 1.000940
+Consumption
+1.05096 < ratio < 1.05097
