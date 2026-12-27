@@ -1,25 +1,26 @@
 # A Unique Steady State Does Not Determine the Future in the Aiyagari Model
 
-Tohid Atashbar. Version 1.2, 27 December 2026. Not yet peer reviewed.
-DOI: https://doi.org/10.5281/zenodo.25672812 (all versions). Version 1.2: https://doi.org/10.5281/zenodo.25677521
+Tohid Atashbar. Version 1.3, 27 December 2026. Not yet peer reviewed.
+DOI: https://doi.org/10.5281/zenodo.25672812 (all versions). Version 1.3: (DOI to come)
 
 **Work in progress.** This text is still being revised. The latest version is always in this repository: check here for updates.
 
-Uniqueness and Dynamics in the Aiyagari Model — Research Series, Paper 2. The series has three papers, all work in progress; for the most recent version of each, check its GitHub repository:
+Uniqueness and Dynamics in the Aiyagari Model — Research Series, Paper 2. The series has four papers, all work in progress; for the most recent version of each, check its GitHub repository:
 
 - Paper 1: [A Unique Steady State Does Not Guarantee Convergence in the Aiyagari Model](https://github.com/tatashbar/aiyagari-unique-steady-state-no-convergence), https://doi.org/10.5281/zenodo.25672721
 - Paper 2 (this repository): [A Unique Steady State Does Not Determine the Future in the Aiyagari Model](https://github.com/tatashbar/aiyagari-unique-steady-state-dynamic-multiplicity), https://doi.org/10.5281/zenodo.25672812
 - Paper 3: [Stationary Uniqueness, Dynamic Determinacy, and Global Convergence in the Aiyagari Model](https://github.com/tatashbar/aiyagari-uniqueness-determinacy-convergence), https://doi.org/10.5281/zenodo.25672814
+- Paper 4: [Uniqueness of Transition Paths in the Aiyagari Model](https://github.com/tatashbar/aiyagari-unique-transition-paths)
 
 ## What this is
 
 A paper (`paper/a_unique_steady_state_does_not_determine_the_future.pdf`, with its LaTeX source, one file with the reference list and the figure inside), the programs behind its computer-assisted steps with the tables of proposed bounds that they verify (`code/`), and their saved outputs (`outputs/`).
 
-Version 1.2 adds Sections 16 to 21: uniqueness of the path from the stationary distribution of the annual two-state economy at relative risk aversion two and three, a restriction on departures at four and five, earnings processes with the same conclusion over an annual range of the other parameters, and the paths near the stationary equilibrium and near the first cycle of a four-state economy that has one steady state and at least two cycles. The results of Version 1.1 did not change.
+Version 1.2 added Sections 16 to 21: uniqueness of the path from the stationary distribution of the annual two-state economy at relative risk aversion two and three, a restriction on departures at four and five, earnings processes with the same conclusion over an annual range of the other parameters, and the paths near the stationary equilibrium and near the first cycle of a four-state economy that has one steady state and at least two cycles. Version 1.3 names Paper 4 of the series and changes nothing else.
 
 ## The question
 
-Can an economy leave its unique steady state without an aggregate shock? The answer depends on the economy. In a five-state Aiyagari economy, the stationary distribution admits a continuum of paths returning to it and two paths approaching opposite phases of a cycle; the two rank a one-time tax oppositely. A four-state economy has a unique stationary equilibrium and at least two distinct endogenous cycles, with capital increases of 51.25% and 53.94% between phases (Papers 1 and 3 of the series). Here its stationary path is locally unique, while each phase of the first cycle admits a continuum of nearby paths. Both economies have extreme parameters and are not calibrations. In a two-state annual benchmark with persistent earnings risk, the stationary equilibrium is unique at every curvature from one to five. At curvatures one, two and three, the only perfect-foresight equilibrium from its stationary distribution is to stay there. At four and five, any other must at some date carry capital more than 17% and 4%, respectively, above its steady value. For all annual parameter values considered, some persistent earnings processes with many states give a unique stationary distribution and no other path from it at every curvature from one to five. Other initial distributions and earnings processes remain open. The proofs combine analytical arguments with exact or outward-rounded computer arithmetic. This is Paper 2 of the series "Uniqueness and Dynamics in the Aiyagari Model", which has three papers; the footnote on page 1 lists them with their repositories. The paper has not yet been peer reviewed.
+Can an economy leave its unique steady state without an aggregate shock? The answer depends on the economy. In a five-state Aiyagari economy, the stationary distribution admits a continuum of paths returning to it and two paths approaching opposite phases of a cycle; the two rank a one-time tax oppositely. A four-state economy has a unique stationary equilibrium and at least two distinct endogenous cycles, with capital increases of 51.25% and 53.94% between phases (Papers 1 and 3 of the series). Here its stationary path is locally unique, while each phase of the first cycle admits a continuum of nearby paths. Both economies have extreme parameters and are not calibrations. In a two-state annual benchmark with persistent earnings risk, the stationary equilibrium is unique at every curvature from one to five. At curvatures one, two and three, the only perfect-foresight equilibrium from its stationary distribution is to stay there. At four and five, any other must at some date carry capital more than 17% and 4%, respectively, above its steady value. For all annual parameter values considered, some persistent earnings processes with many states give a unique stationary distribution and no other path from it at every curvature from one to five. Paper 4 of the series treats the distributions that some permanent productivity changes and capital income tax reforms leave behind. Other initial distributions and earnings processes remain open. The proofs combine analytical arguments with exact or outward-rounded computer arithmetic. This is Paper 2 of the series "Uniqueness and Dynamics in the Aiyagari Model", which has four papers; the footnote on page 1 lists them with their repositories. The paper has not yet been peer reviewed.
 
 ## Results and their status
 
@@ -78,6 +79,6 @@ Paper, saved outputs and text: CC BY 4.0. Programs: MIT License. See `LICENSE`.
 
 ## How to cite
 
-Atashbar, T. (2026). *A Unique Steady State Does Not Determine the Future in the Aiyagari Model.* Version 1.2, 27 December 2026. Zenodo. https://doi.org/10.5281/zenodo.25672812 (all versions); https://github.com/tatashbar/aiyagari-unique-steady-state-dynamic-multiplicity.
+Atashbar, T. (2026). *A Unique Steady State Does Not Determine the Future in the Aiyagari Model.* Version 1.3, 27 December 2026. Zenodo. https://doi.org/10.5281/zenodo.25672812 (all versions); https://github.com/tatashbar/aiyagari-unique-steady-state-dynamic-multiplicity.
 
 > This repository is part of the **experiments** I run in [my AI Studio](https://github.com/tatashbar/Economic-Modeling-Studio) using different AI models. I choose each problem, propose an approach, and guide the work step by step. I follow the main reasoning and decide whether to accept it, reject it, or suggest an alternative. I generally review the text and code at a high level, looking more closely when needed. So if you ask me about a specific detail later, I'll probably need to revisit it to refresh my memory. Any errors are mine. The results have not yet been peer reviewed.
