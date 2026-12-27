@@ -1,7 +1,7 @@
 # A Unique Steady State Does Not Determine the Future in the Aiyagari Model
 
 Tohid Atashbar. Version 1.3, 27 December 2026. Not yet peer reviewed.
-DOI: https://doi.org/10.5281/zenodo.25672812 (all versions). Version 1.3: (DOI to come)
+DOI: https://doi.org/10.5281/zenodo.25672812 (all versions). Version 1.3: https://doi.org/10.5281/zenodo.25695690
 
 **Work in progress.** This text is still being revised. The latest version is always in this repository: check here for updates.
 
@@ -10,7 +10,7 @@ Uniqueness and Dynamics in the Aiyagari Model — Research Series, Paper 2. The 
 - Paper 1: [A Unique Steady State Does Not Guarantee Convergence in the Aiyagari Model](https://github.com/tatashbar/aiyagari-unique-steady-state-no-convergence), https://doi.org/10.5281/zenodo.25672721
 - Paper 2 (this repository): [A Unique Steady State Does Not Determine the Future in the Aiyagari Model](https://github.com/tatashbar/aiyagari-unique-steady-state-dynamic-multiplicity), https://doi.org/10.5281/zenodo.25672812
 - Paper 3: [Stationary Uniqueness, Dynamic Determinacy, and Global Convergence in the Aiyagari Model](https://github.com/tatashbar/aiyagari-uniqueness-determinacy-convergence), https://doi.org/10.5281/zenodo.25672814
-- Paper 4: [Uniqueness of Transition Paths in the Aiyagari Model](https://github.com/tatashbar/aiyagari-unique-transition-paths)
+- Paper 4: [Uniqueness of Transition Paths in the Aiyagari Model](https://github.com/tatashbar/aiyagari-unique-transition-paths), https://doi.org/10.5281/zenodo.25695582
 
 ## What this is
 
