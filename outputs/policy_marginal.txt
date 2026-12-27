@@ -1,0 +1,22 @@
+# command: python3 -B code/certificates/policy_marginal.py
+row 0 shift bound 25381479/1000000000000000000000000 row sum bound 4942672732733647/12500000000000000000000
+row 1 shift bound 44351/1953125000000000000000 row sum bound 3158395793636058359/1000000000000000000000000
+PASS: strict self-map and contraction, feasible interior spells, ratio in (1.34682,1.34683)
+A base shift,lip upper bounds in 1e-6: 33461 608169
+L in 1e-9: (1937118096333, 1937118096340)
+A tax shift,lip upper bounds in 1e-6: 48064 608170
+L in 1e-9: (1937080740350, 1937080740357)
+Welfare change in 1e-9: (37355977, 37355990)
+Consumption-equivalent change in units of 1e-6 percent: (1928, 1929)
+B base shift,lip upper bounds in 1e-6: 38528 608169
+L in 1e-9: (1946372842561, 1946372842568)
+B tax shift,lip upper bounds in 1e-6: 38623 608169
+L in 1e-9: (1946423054897, 1946423054903)
+Welfare change in 1e-9: (-50212341, -50212329)
+Consumption-equivalent change in units of 1e-6 percent: (-2580, -2579)
+PASS: opposite signs of infinite-horizon welfare effects.
+Phase 0 branch shift and lip in 1e-6, upper bounds 14358 611604
+Phase 1 branch shift and lip in 1e-6, upper bounds 10893 609378
+Phase A uniform welfare derivative bounds in 1e-9 (22359174, 52344590)
+Phase B uniform welfare derivative bounds in 1e-9 (-61014551, -39429086)
+PASS: strict opposite welfare monotonicity along both branches.

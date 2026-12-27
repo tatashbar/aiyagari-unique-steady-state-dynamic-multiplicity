@@ -1,0 +1,5 @@
+# command: python3 -B code/search/crosscheck.py (OPENBLAS_NUM_THREADS=1)
+z 1.0 H -5.681888937072362 finite difference errors [np.float64(4.701453359956531e-08), np.float64(1.4355397581766738e-07), np.float64(7.804334138938884e-07)]
+z -1.0 H -1.0001967448401172 finite difference errors [np.float64(1.6133461233636126e-09), np.float64(3.224955558156495e-07), np.float64(4.3670309890497805e-06)]
+z 1.0 H -40.22552025704251 finite difference errors [np.float64(1.6354471128465775e-06), np.float64(8.201195811352591e-08), np.float64(5.3041795382569035e-06)]
+z -1.0 H -0.9868106215220355 finite difference errors [np.float64(1.0777004022521908e-07), np.float64(4.0829143066467566e-08), np.float64(9.880401360740088e-06)]

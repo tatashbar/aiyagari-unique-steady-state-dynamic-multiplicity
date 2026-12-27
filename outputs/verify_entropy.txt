@@ -1,0 +1,2 @@
+# command: python3 -B code/verify_entropy.py
+PASS: global entropy exclusion for the narrow-risk example

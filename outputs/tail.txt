@@ -1,0 +1,3 @@
+# command: python3 -B code/annual/tail.py
+Tail states 85536 maximum residual numerator 945196 over 10000000000000
+PASS: rival wealth on stationary tail above 40 is below 1/2000

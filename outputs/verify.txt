@@ -48,4 +48,90 @@ Initial Gini in units 1e-5 (51134, 51135)
 C ratio in units 1e-5 (105027, 105029)
 PASS. Date-zero consumption, date-one wealth Gini and lifetime welfare.
 
-All checks passed. welfare imports transition, which verifies the limiting cycle first.
+CHECK policy_marginal
+row 0 shift bound 25381479/1000000000000000000000000 row sum bound 4942672732733647/12500000000000000000000
+row 1 shift bound 44351/1953125000000000000000 row sum bound 3158395793636058359/1000000000000000000000000
+PASS: strict self-map and contraction, feasible interior spells, ratio in (1.34682,1.34683)
+A base shift,lip upper bounds in 1e-6: 33461 608169
+L in 1e-9: (1937118096333, 1937118096340)
+A tax shift,lip upper bounds in 1e-6: 48064 608170
+L in 1e-9: (1937080740350, 1937080740357)
+Welfare change in 1e-9: (37355977, 37355990)
+Consumption-equivalent change in units of 1e-6 percent: (1928, 1929)
+B base shift,lip upper bounds in 1e-6: 38528 608169
+L in 1e-9: (1946372842561, 1946372842568)
+B tax shift,lip upper bounds in 1e-6: 38623 608169
+L in 1e-9: (1946423054897, 1946423054903)
+Welfare change in 1e-9: (-50212341, -50212329)
+Consumption-equivalent change in units of 1e-6 percent: (-2580, -2579)
+PASS: opposite signs of infinite-horizon welfare effects.
+Phase 0 branch shift and lip in 1e-6, upper bounds 14358 611604
+Phase 1 branch shift and lip in 1e-6, upper bounds 10893 609378
+Phase A uniform welfare derivative bounds in 1e-9 (22359174, 52344590)
+Phase B uniform welfare derivative bounds in 1e-9 (-61014551, -39429086)
+PASS: strict opposite welfare monotonicity along both branches.
+
+CHECK benchmark_match
+PASS. 72 distinct earnings in (0.718,1.282).
+Target log standard deviation log(3/2)/2, autocorrelation 4/5.
+Lower bounds on signed residuals, by face, scaled by 1000000000000000000000000
+B faces: [41236070915244472162, 41254003914337841855]
+p faces (4 subintervals each): [1381700141127112426756, 1382390393753869513940, 1383080837370576896429, 1383771471997107438367] [1412527305739922279082, 1413240148433227407138, 1413953195241365390802, 1414666446190092439563]
+PASS. Wealth slack exceeds one wage unit.
+
+CHECK annual moments
+PASS 104044 /100000, 24209 nodes, 191772 quadratic pieces
+PASS 104049 /100000, 24841 nodes, 196629 quadratic pieces
+bound 0 True True 4.578963879 4578963879/1000000000
+bound 1 False True -4.7503346748 -11875836687/2500000000
+bound 0 False False 0.0984003527 984003527/10000000000
+bound 1 True False 0.1399969143 1399969143/10000000000
+sum 0.238397267
+PASS: stationary return bracket and continuous-asset moment test
+
+CHECK annual moments_crosscheck
+household 0 0 0 48402
+household 0 0 1 47560
+household 0 1 0 48250
+household 0 1 1 47560
+household 1 0 0 49667
+household 1 0 1 48724
+household 1 1 0 49514
+household 1 1 1 48724
+maximum 0 1 4.5789638788403755
+maximum 1 0 -4.750334674940125
+maximum 0 0 0.09821051070295608
+maximum 1 1 0.13999691407771064
+PASS: independent policy inequalities, stationary bracket and moments.
+
+CHECK verify_entropy
+PASS: global entropy exclusion for the narrow-risk example
+
+CHECK corridor/check
+PASS: tangent estimate on [1,1.42]
+PASS: capital envelope on [1,1.42]
+PASS: cap 1.22 via predecessor recursion
+Super solution 1.22
+PASS 1.22 to 1.17 2 20
+Super solution 1.17
+PASS 1.17 to 1.15 2 19
+Super solution 1.15
+PASS 1.15 to 1.14 2 22
+Super solution 1.14
+PASS 1.14 to 1.13 7 27
+PASS: 1 <= K/K_R < 1.13 at all dates
+
+CHECK annual/tail
+Tail states 85536 maximum residual numerator 945196 over 10000000000000
+PASS: rival wealth on stationary tail above 40 is below 1/2000
+
+CHECK annual/global_energy
+bins 0 min at 5.1 peak costs 0.8825356907 190.313502597
+bins 1 min at 4.6 peak costs 0.3624208672 197.8529959593
+Poisson cost 0 12669096607/100000000000 0.12669096607
+Poisson cost 1 139822401/1250000000 0.1118579208
+Total 0.23854888687
+PASS: nonlinear loss below .240, clearing contribution above .262
+PASS: global residual comparison on the certified corridor
+
+PASS. Baseline, policy, matched earnings moments, stationary, capital corridor, tail and global uniqueness certificates.

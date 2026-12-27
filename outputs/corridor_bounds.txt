@@ -1,0 +1,3 @@
+# command: python3 -B code/corridor/bounds.py
+PASS: tangent estimate on [1,1.42]
+PASS: capital envelope on [1,1.42]

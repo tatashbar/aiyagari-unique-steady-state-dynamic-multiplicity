@@ -1,0 +1,8 @@
+# command: python3 -B code/annual/global_energy.py
+bins 0 min at 5.1 peak costs 0.8825356907 190.313502597
+bins 1 min at 4.6 peak costs 0.3624208672 197.8529959593
+Poisson cost 0 12669096607/100000000000 0.12669096607
+Poisson cost 1 139822401/1250000000 0.1118579208
+Total 0.23854888687
+PASS: nonlinear loss below .240, clearing contribution above .262
+PASS: global residual comparison on the certified corridor

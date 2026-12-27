@@ -1,0 +1,9 @@
+# command: python3 -B code/annual/moments.py
+PASS 104044 /100000, 24209 nodes, 191772 quadratic pieces
+PASS 104049 /100000, 24841 nodes, 196629 quadratic pieces
+bound 0 True True 4.578963879 4578963879/1000000000
+bound 1 False True -4.7503346748 -11875836687/2500000000
+bound 0 False False 0.0984003527 984003527/10000000000
+bound 1 True False 0.1399969143 1399969143/10000000000
+sum 0.238397267
+PASS: stationary return bracket and continuous-asset moment test

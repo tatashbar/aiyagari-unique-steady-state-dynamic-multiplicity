@@ -1,0 +1,14 @@
+# command: python3 -B code/annual/moments_crosscheck.py
+household 0 0 0 48402
+household 0 0 1 47560
+household 0 1 0 48250
+household 0 1 1 47560
+household 1 0 0 49667
+household 1 0 1 48724
+household 1 1 0 49514
+household 1 1 1 48724
+maximum 0 1 4.5789638788403755
+maximum 1 0 -4.750334674940125
+maximum 0 0 0.09821051070295608
+maximum 1 1 0.13999691407771064
+PASS: independent policy inequalities, stationary bracket and moments.

@@ -1,0 +1,3 @@
+# command: python3 -B code/annual/household.py
+PASS 104044 /100000, 24209 nodes, 191772 quadratic pieces
+PASS 104049 /100000, 24841 nodes, 196629 quadratic pieces
