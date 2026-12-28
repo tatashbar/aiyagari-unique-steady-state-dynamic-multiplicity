@@ -1,7 +1,7 @@
 # A Unique Steady State Does Not Determine the Future in the Aiyagari Model
 
-Tohid Atashbar. Version 1.4, 27 December 2026. Not yet peer reviewed.
-DOI: https://doi.org/10.5281/zenodo.25672812 (all versions). Version 1.4: https://doi.org/10.5281/zenodo.25699773
+Tohid Atashbar. Version 1.5, 28 December 2026. Not yet peer reviewed.
+DOI: https://doi.org/10.5281/zenodo.25672812 (all versions). Version 1.5: (DOI to come)
 
 **Work in progress.** This text is still being revised. The latest version is always in this repository: check here for updates.
 
@@ -16,7 +16,7 @@ Uniqueness and Dynamics in the Aiyagari Model — Research Series, Paper 2. The 
 
 A paper (`paper/a_unique_steady_state_does_not_determine_the_future.pdf`, with its LaTeX source, one file with the reference list and the figure inside), the programs behind its computer-assisted steps with the tables of proposed bounds that they verify (`code/`), and their saved outputs (`outputs/`).
 
-Version 1.2 added Sections 16 to 21: uniqueness of the path from the stationary distribution of the annual two-state economy at relative risk aversion two and three, a restriction on departures at four and five, earnings processes with the same conclusion over an annual range of the other parameters, and the paths near the stationary equilibrium and near the first cycle of a four-state economy that has one steady state and at least two cycles. Version 1.3 names Paper 4 of the series and changes nothing else. Version 1.4 corrects sentences on cited work (Angeletos and Calvet, 2005; Aiyagari, 1994) and brings the sentences on Paper 4 in line with its Version 1.1. No theorem, proof, number or program changed.
+Version 1.2 added Sections 16 to 21: uniqueness of the path from the stationary distribution of the annual two-state economy at relative risk aversion two and three, a restriction on departures at four and five, earnings processes with the same conclusion over an annual range of the other parameters, and the paths near the stationary equilibrium and near the first cycle of a four-state economy that has one steady state and at least two cycles. Version 1.3 names Paper 4 of the series and changes nothing else. Version 1.4 corrects sentences on cited work (Angeletos and Calvet, 2005; Aiyagari, 1994) and brings the sentences on Paper 4 in line with its Version 1.1. No theorem, proof, number or program changed. Version 1.5 shortens the section on how the work was carried out. No result, proof or program changed.
 
 ## The question
 
@@ -67,7 +67,7 @@ This runs all checks in about fifty minutes and stops at any failed check; it ne
 
 ## How this work was carried out
 
-The modeling work in this paper was carried out by the author with the use of three AI systems, Astra 6.3 (OpenAI), Claude Fable 5.2 and Claude Opus 5.6 (Anthropic), along with his own AI modeling tool, Economic Modeling Studio ("The Studio"), https://github.com/tatashbar/Economic-Modeling-Studio, under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue and set the standards of verification. Under that direction the results, their proofs, the programs and the first version of the text were obtained with Astra 6.3. The programs, including those added in Versions 1.1 and 1.2, were run again with the Claude systems, and the numbers in the text were compared with their outputs. The proofs and the text of Sections 1 to 15 were checked separately with the Claude systems. These checks led to an exact statement of the primitives that may vary in Sections 8 and 14, a warning on the size of the neighborhoods, the hypothesis of Lemma 1, the restriction of the abstract's statement on Theorem 7 to perfect-foresight equilibria, and a fuller account of earlier work; no number needed a correction. The proofs of the statements added in Version 1.2 (Sections 16 to 21) were derived again with the Claude systems, and the derivatives and projection tests of Theorem 26 were recomputed from the primitives with a separately written program. This check changed no theorem and no number; it completed short steps in the proofs of Theorems 10, 13 and 17 and states that Theorem 15 gives existence without a number of states. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.
+The results, proofs and programs of this paper were developed with the assistance of AI tools, along with the author's Economic Modeling Studio, under the author's direction. The author is responsible for the content and for any errors.
 
 See the section of that name in the paper.
 
@@ -79,6 +79,6 @@ Paper, saved outputs and text: CC BY 4.0. Programs: MIT License. See `LICENSE`.
 
 ## How to cite
 
-Atashbar, T. (2026). *A Unique Steady State Does Not Determine the Future in the Aiyagari Model.* Version 1.4, 27 December 2026. Zenodo. https://doi.org/10.5281/zenodo.25672812 (all versions); https://github.com/tatashbar/aiyagari-unique-steady-state-dynamic-multiplicity.
+Atashbar, T. (2026). *A Unique Steady State Does Not Determine the Future in the Aiyagari Model.* Version 1.5, 28 December 2026. Zenodo. https://doi.org/10.5281/zenodo.25672812 (all versions); https://github.com/tatashbar/aiyagari-unique-steady-state-dynamic-multiplicity.
 
 > This repository is part of the **experiments** I run in [my AI Studio](https://github.com/tatashbar/Economic-Modeling-Studio) using different AI models. I choose each problem, propose an approach, and guide the work step by step. I follow the main reasoning and decide whether to accept it, reject it, or suggest an alternative. I generally review the text and code at a high level, looking more closely when needed. So if you ask me about a specific detail later, I'll probably need to revisit it to refresh my memory. Any errors are mine. The results have not yet been peer reviewed.
